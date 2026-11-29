@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boarding House System — Find and book your room</title>
+  <meta name="description" content="Browse available boarding house rooms, check prices, amenities and location, then send a booking request online.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner" id="siteHeader"></div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> Now accepting reservations</span>
+          <h1>Find a room that<br>feels like <span>home</span>.</h1>
+          <p class="hero-lead">
+            Browse verified boarding houses, compare prices and amenities, and reserve your
+            space online. The owner reviews every request — no more walking around the city
+            just to check if a room is still available.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#rooms">Browse rooms</a>
+            <a class="btn btn-outline" href="auth.html?mode=register">Create an account</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong id="statRooms">0</strong><span>Rooms listed</span></div>
+            <div><strong id="statSlots">0</strong><span>Slots open</span></div>
+            <div><strong id="statHouses">0</strong><span>Boarding houses</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="photo">
+            <img src="assets/img/photos/hero.jpg"
+                 alt="A bright, cozy boarding house bedroom"
+                 onerror="this.onerror=null;this.src='assets/img/room-4.svg'">
+          </div>
+          <div class="float-card one">
+            <span class="ic" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <div>Near schools &amp; IT Park<small>Cebu City locations</small></div>
+          </div>
+          <div class="float-card two">
+            <span class="ic" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+            </span>
+            <div>Owner-approved bookings<small>Review in 24–48 hours</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="section-sm trust-section">
+      <div class="container">
+        <div class="trust-strip">
+          <div class="trust-item">
+            <span class="ic" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <div><strong>Verified listings</strong><span>Real photos &amp; honest prices</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="ic" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+            </span>
+            <div><strong>Easy booking</strong><span>Send a request in minutes</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="ic" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <div><strong>Fast response</strong><span>Owner reviews in 24–48 hours</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="ic" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6h18v6"/><path d="M3 12V7"/><path d="M7 12V9h4.5v3"/><path d="M3 18h18"/></svg>
+            </span>
+            <div><strong>Move-in ready</strong><span>Furnished rooms, flexible terms</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section class="section rooms-section" id="rooms">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Available rooms</h2>
+            <p>See actual photos, monthly price, room capacity, amenities, and location before you book.</p>
+          </div>
+          <span class="small muted" id="roomsCount"></span>
+        </div>
+        <div class="rooms-grid" id="roomsGrid"></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How booking works</h2>
+            <p>From browsing to moving in — here is the whole reservation process in four simple steps.</p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>Create your account</h3>
+            <p>Register with your name, email, contact number, and password, or log in if you already have one.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>Choose a room</h3>
+            <p>Compare photos, monthly prices, room capacity, amenities, and location. Pick your move-in date.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>Submit a request</h3>
+            <p>The owner reviews your booking and approves or rejects it. You can track the status anytime.</p>
+          </div>
+          <div class="step">
+            <div class="num">4</div>
+            <h3>Confirm &amp; move in</h3>
+            <p>Once approved, follow the owner's instructions, confirm your reservation, and get your keys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Loved by our tenants</h2>
+            <p>Students, workers, and families who found their home with us.</p>
+          </div>
+        </div>
+        <div class="testimonials">
+          <div class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“As a working student, I needed a safe place near IT Park. The booking process was so easy and the owner replied the next day.”</blockquote>
+            <div class="who">
+              <span class="avatar">AL</span>
+              <div><strong>Ana Lim</strong><span>IT Park tenant · 8 months</span></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“I reserved my room while still in the province. I just submitted my move-in date and everything was ready when I arrived.”</blockquote>
+            <div class="who">
+              <span class="avatar">MR</span>
+              <div><strong>Mark Rivera</strong><span>Lahug tenant · 1 year</span></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“The room photos and prices were accurate. No surprises when I moved in — exactly what I saw on the website.”</blockquote>
+            <div class="who">
+              <span class="avatar">GT</span>
+              <div><strong>Grace Tan</strong><span>Banilad tenant · 6 months</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section-sm features-section">
+      <div class="container">
+        <div class="features">
+          <div class="feature">
+            <div class="ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+            </div>
+            <div>
+              <h3>Real-time availability</h3>
+              <p>Open slots update automatically as reservations get approved and confirmed.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h3>Owner-approved</h3>
+              <p>Every booking request is reviewed by the owner before a reservation is confirmed.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <div>
+              <h3>Track your status</h3>
+              <p>See whether your booking is Pending, Approved, Rejected, Cancelled, or Confirmed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Ready to find your next home?</h2>
+            <p>Create a free account, choose a room, and send your booking request in minutes. The owner will review it and guide you through the reservation.</p>
+          </div>
+          <div class="row row-wrap">
+            <a class="btn btn-accent" href="auth.html?mode=register">Create free account</a>
+            <a class="btn btn-outline" href="#rooms">Browse rooms</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Boarding House System</strong> · Cebu City, Philippines</p>
+        <p class="tiny">© <span id="year"></span> Boarding House System. Demo booking and reservation system.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="dashboard.html">My Bookings</a>
+        <a href="admin.html">Landlord Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

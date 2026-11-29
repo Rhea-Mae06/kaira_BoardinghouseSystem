@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings — Boarding House System</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner" id="siteHeader"></div>
+  </header>
+
+  <main>
+    <div class="container page-head">
+      <h1 id="greeting">My bookings</h1>
+      <p>Track every booking request and reservation in one place.</p>
+    </div>
+
+    <section class="container section-sm">
+      <div class="stats-grid">
+        <div class="stat accent">
+          <div class="label">Total bookings</div>
+          <div class="value" id="statTotal">0</div>
+        </div>
+        <div class="stat warn">
+          <div class="label">Pending review</div>
+          <div class="value" id="statPending">0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Approved</div>
+          <div class="value" id="statApproved">0</div>
+        </div>
+        <div class="stat ok">
+          <div class="label">Confirmed</div>
+          <div class="value" id="statConfirmed">0</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <div>
+          <div class="spread" style="margin-bottom:16px;flex-wrap:wrap;gap:10px">
+            <h2 style="margin:0;font-size:1.25rem">Booking history</h2>
+            <div class="chips" id="statusChips">
+              <button class="chip active" type="button" data-status="All">All</button>
+              <button class="chip" type="button" data-status="Pending">Pending</button>
+              <button class="chip" type="button" data-status="Approved">Approved</button>
+              <button class="chip" type="button" data-status="Confirmed">Confirmed</button>
+              <button class="chip" type="button" data-status="Rejected">Rejected</button>
+              <button class="chip" type="button" data-status="Cancelled">Cancelled</button>
+            </div>
+          </div>
+          <div class="booking-list" id="bookingList"></div>
+        </div>
+
+        <aside class="stack">
+          <div class="card profile-card">
+            <div class="profile-top">
+              <span class="avatar" id="profileAvatar">?</span>
+              <div>
+                <h3 id="profileName">Tenant</h3>
+                <p>Tenant account</p>
+              </div>
+            </div>
+            <dl class="kv">
+              <div><dt>Email</dt><dd id="profileEmail">—</dd></div>
+              <div><dt>Contact</dt><dd id="profileContact">—</dd></div>
+              <div><dt>Member since</dt><dd id="profileSince">—</dd></div>
+            </dl>
+            <a class="btn btn-primary btn-block" href="index.html#rooms" style="margin-top:18px">Book another room</a>
+          </div>
+
+          <div class="card card-flat">
+            <h3 style="font-size:1rem;margin-bottom:6px">Need help?</h3>
+            <p class="small muted" style="margin-bottom:14px">Message the landlord for reservation instructions, payments, or house rules.</p>
+            <dl class="kv">
+              <div><dt>Landlord</dt><dd>Kaira Dela Cruz</dd></div>
+              <div><dt>Contact</dt><dd>0917 555 0101</dd></div>
+              <div><dt>Office hours</dt><dd>8am – 6pm</dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Boarding House System · Cebu City, Philippines</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#rooms">Rooms</a>
+        <a href="dashboard.html">My Bookings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

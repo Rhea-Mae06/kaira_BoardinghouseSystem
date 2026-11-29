@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landlord Admin Panel — Boarding House System</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner" id="siteHeader"></div>
+  </header>
+
+  <main>
+    <div class="container page-head">
+      <div class="spread" style="flex-wrap:wrap;gap:14px">
+        <div>
+          <h1>Landlord admin panel</h1>
+          <p>Review booking requests, approve or reject reservations, and manage your rooms.</p>
+          <p class="tiny muted" style="margin-top:6px">Tip: pending requests have <strong>Approve</strong> and <strong>Reject</strong> buttons. Approved bookings wait for the tenant to confirm.</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="addRoomBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          Add room
+        </button>
+      </div>
+    </div>
+
+    <section class="container section-sm">
+      <div class="stats-grid">
+        <div class="stat warn">
+          <div class="label">Pending requests</div>
+          <div class="value" id="statPending">0</div>
+        </div>
+        <div class="stat accent">
+          <div class="label">Approved</div>
+          <div class="value" id="statApproved">0</div>
+        </div>
+        <div class="stat ok">
+          <div class="label">Confirmed</div>
+          <div class="value" id="statConfirmed">0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Rooms listed</div>
+          <div class="value" id="statRooms">0</div>
+        </div>
+      </div>
+
+      <div class="admin-tabs" id="adminTabs">
+        <button type="button" class="active" data-tab="requests">Booking requests</button>
+        <button type="button" data-tab="rooms">Manage rooms</button>
+      </div>
+
+      <!-- REQUESTS -->
+      <div id="requestsPanel">
+        <div class="spread" style="margin-bottom:14px;flex-wrap:wrap;gap:10px">
+          <div class="chips" id="reqChips">
+            <button class="chip active" type="button" data-status="All">All</button>
+            <button class="chip" type="button" data-status="Pending">Pending</button>
+            <button class="chip" type="button" data-status="Approved">Approved</button>
+            <button class="chip" type="button" data-status="Confirmed">Confirmed</button>
+            <button class="chip" type="button" data-status="Rejected">Rejected</button>
+            <button class="chip" type="button" data-status="Cancelled">Cancelled</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tenant</th>
+                <th>Room</th>
+                <th>Move-in</th>
+                <th>Duration</th>
+                <th>Status</th>
+                <th>Requested</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="requestsBody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state hidden" id="requestsEmpty" style="margin-top:16px">
+          <h3>No requests here</h3>
+          <p>Booking requests from tenants will appear in this table.</p>
+        </div>
+      </div>
+
+      <!-- ROOMS -->
+      <div id="roomsPanel" class="hidden">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Monthly rent</th>
+                <th>Capacity</th>
+                <th>Slots (open / total)</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="roomsBody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state hidden" id="roomsEmpty" style="margin-top:16px">
+          <h3>No rooms yet</h3>
+          <p>Add your first room so tenants can start booking.</p>
+          <button class="btn btn-primary btn-sm" type="button" id="addRoomBtn2">Add room</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Boarding House System · Landlord console</p>
+      <div class="footer-links">
+        <a href="index.html">View website</a>
+        <a href="index.html#rooms">Rooms</a>
+        <a href="admin.html">Admin Panel</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

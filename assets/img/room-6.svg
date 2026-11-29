@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Family Room F">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4ecd8"/><stop offset="1" stop-color="#e2d3b4"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bb9166"/><stop offset="1" stop-color="#96704a"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd6f0"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect y="352" width="800" height="148" fill="url(#floor)"/>
+  <rect y="350" width="800" height="6" fill="#6f4a2a" opacity=".45"/>
+  <g>
+    <rect x="508" y="56" width="236" height="184" rx="8" fill="#ffffff"/>
+    <rect x="522" y="70" width="208" height="156" fill="url(#sky)"/>
+    <circle cx="682" cy="108" r="20" fill="#fde68a"/>
+    <path d="M522 186c34-24 60-18 90-28s54 2 84-4 34 6 34 8v64H522z" fill="#7fc0a1"/>
+    <path d="M522 206c40-12 68-4 100-10s58 4 78 2 30 2 30 2v26H522z" fill="#4f9e7c"/>
+    <path d="M626 70v156M522 148h208" stroke="#ffffff" stroke-width="8"/>
+  </g>
+  <g>
+    <rect x="60" y="216" width="196" height="176" rx="12" fill="#8a6440"/>
+    <rect x="70" y="226" width="176" height="72" rx="8" fill="#f7f1e6"/>
+    <rect x="70" y="308" width="176" height="72" rx="8" fill="#f7f1e6"/>
+    <rect x="86" y="248" width="66" height="34" rx="7" fill="#ffffff" opacity=".92"/>
+    <rect x="164" y="248" width="66" height="34" rx="7" fill="#ffffff" opacity=".92"/>
+    <rect x="86" y="330" width="66" height="34" rx="7" fill="#ffffff" opacity=".92"/>
+    <rect x="164" y="330" width="66" height="34" rx="7" fill="#ffffff" opacity=".92"/>
+    <rect x="78" y="300" width="160" height="12" rx="6" fill="#a87c52"/>
+    <rect x="86" y="288" width="50" height="12" rx="6" fill="#f59e0b" opacity=".8"/>
+    <rect x="156" y="288" width="50" height="12" rx="6" fill="#f59e0b" opacity=".8"/>
+  </g>
+  <g>
+    <rect x="292" y="292" width="168" height="88" rx="10" fill="#f7f1e6"/>
+    <rect x="292" y="292" width="168" height="22" rx="10" fill="#e7dcc7"/>
+    <rect x="288" y="266" width="74" height="114" rx="12" fill="#7a8b4e"/>
+    <rect x="288" y="266" width="74" height="114" rx="12" fill="#9aab6b" opacity=".45"/>
+    <rect x="304" y="286" width="44" height="34" rx="7" fill="#ffffff" opacity=".9"/>
+    <rect x="366" y="312" width="86" height="44" rx="8" fill="#f59e0b" opacity=".8"/>
+    <rect x="366" y="312" width="86" height="12" rx="6" fill="#ffffff" opacity=".35"/>
+    <rect x="300" y="364" width="12" height="20" rx="3" fill="#5d3a22"/>
+    <rect x="442" y="364" width="12" height="20" rx="3" fill="#5d3a22"/>
+  </g>
+  <g>
+    <rect x="500" y="300" width="64" height="54" rx="8" fill="#c47a4e"/>
+    <path d="M532 300v-56M532 268c-22-4-32-20-30-40 22 2 32 18 30 40zM532 286c22-6 30-22 26-42-22 4-30 20-26 42z" fill="#3f8f57"/>
+    <rect x="596" y="316" width="46" height="46" rx="8" fill="#c47a4e"/>
+    <path d="M619 316v-46M619 290c-18-4-26-16-24-34 18 2 26 14 24 34zM619 304c18-4 24-18 22-34-18 2-24 16-22 34z" fill="#4e9e62"/>
+  </g>
+  <ellipse cx="330" cy="428" rx="270" ry="44" fill="#7a8b4e" opacity=".12"/>
+</svg>

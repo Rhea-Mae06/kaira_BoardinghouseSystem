@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Garden View Room C">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf3dc"/><stop offset="1" stop-color="#cfe4b8"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d3b083"/><stop offset="1" stop-color="#b08a5c"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#eaf7ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect y="352" width="800" height="148" fill="url(#floor)"/>
+  <rect y="350" width="800" height="6" fill="#8a6440" opacity=".45"/>
+  <g>
+    <rect x="470" y="52" width="264" height="214" rx="8" fill="#ffffff"/>
+    <rect x="484" y="66" width="236" height="186" fill="url(#sky)"/>
+    <circle cx="670" cy="104" r="20" fill="#fde68a"/>
+    <path d="M484 196c40-26 70-30 108-18s76-6 128 10v64H484z" fill="#79b96a"/>
+    <path d="M484 218c46-18 82-10 116 0s74-6 120 6v28H484z" fill="#4e9a52"/>
+    <path d="M560 196c8-26 22-36 40-42-4 22-14 34-24 44M636 196c2-30 16-46 34-52-2 26-14 42-26 54" fill="#2f7a45"/>
+    <path d="M602 66v186M484 150h236" stroke="#ffffff" stroke-width="8"/>
+  </g>
+  <g>
+    <rect x="146" y="286" width="278" height="94" rx="10" fill="#fbf7ee"/>
+    <rect x="146" y="286" width="278" height="24" rx="10" fill="#e9e0cd"/>
+    <rect x="142" y="252" width="96" height="128" rx="12" fill="#6b8e4e"/>
+    <rect x="142" y="252" width="96" height="128" rx="12" fill="#8aa863" opacity=".45"/>
+    <rect x="160" y="276" width="60" height="40" rx="8" fill="#ffffff" opacity=".9"/>
+    <rect x="252" y="312" width="156" height="52" rx="9" fill="#f59e0b" opacity=".78"/>
+    <rect x="252" y="312" width="156" height="14" rx="7" fill="#ffffff" opacity=".35"/>
+    <rect x="164" y="326" width="52" height="32" rx="7" fill="#ffffff" opacity=".94"/>
+    <rect x="262" y="326" width="58" height="28" rx="7" fill="#ffffff" opacity=".9"/>
+    <rect x="158" y="368" width="12" height="22" rx="3" fill="#5d3a22"/>
+    <rect x="398" y="368" width="12" height="22" rx="3" fill="#5d3a22"/>
+  </g>
+  <g>
+    <rect x="536" y="318" width="84" height="12" rx="6" fill="#8a6440"/>
+    <rect x="548" y="330" width="10" height="62" fill="#8a6440"/>
+    <rect x="596" y="330" width="10" height="62" fill="#8a6440"/>
+    <rect x="546" y="290" width="16" height="28" rx="4" fill="#e9e0cd"/>
+    <rect x="572" y="282" width="30" height="36" rx="5" fill="#c9d8b4"/>
+  </g>
+  <g>
+    <rect x="666" y="300" width="46" height="52" rx="8" fill="#c47a4e"/>
+    <path d="M689 300v-52M689 270c-22-4-32-20-30-38 22 2 32 18 30 38zM689 286c22-6 30-22 26-40-22 4-30 20-26 40z" fill="#3f8f57"/>
+  </g>
+  <ellipse cx="360" cy="424" rx="250" ry="42" fill="#4e9a52" opacity=".12"/>
+</svg>
